@@ -1,0 +1,12 @@
+import {
+  getEmployeeById,
+  getActiveEmployees
+} from "./employee-registry.js";
+
+const gabriel = getEmployeeById("EMP001");
+
+console.log("FUNCIONÁRIO LOCALIZADO:");
+console.log(gabriel);
+
+console.log("\nFUNCIONÁRIOS ATIVOS:");
+console.log(getActiveEmployees());

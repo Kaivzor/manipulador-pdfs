@@ -1,0 +1,21 @@
+{
+  "name": "assinador-pdf-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Primeiro protótipo do motor de assinaturas sobre PDFs",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "pdf-lib": "^1.17.1",
+    "react": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,44 @@
+:root {
+  /* Cores principais */
+  --color-primary: #243B5A;
+  --color-primary-hover: #192D47;
+  --color-accent: #3978C6;
+
+  /* Backgrounds */
+  --color-background: #F4F6F9;
+  --color-surface: #FFFFFF;
+  --color-surface-secondary: #EDF1F6;
+
+  /* Textos */
+  --color-text-primary: #202B3C;
+  --color-text-secondary: #6B7789;
+  --color-text-muted: #9AA4B2;
+
+  /* Estados */
+  --color-success: #23966A;
+  --color-warning: #D99A32;
+  --color-danger: #D9534F;
+  --color-info: #3978C6;
+
+  /* Bordas */
+  --color-border: #E1E6ED;
+
+  /* Dimensões */
+  --sidebar-width: 250px;
+  --header-height: 68px;
+
+  /* Espaçamentos */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Bordas arredondadas */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Sombras */
+  --shadow-card: 0 2px 8px rgba(25, 45, 71, 0.05);
+}
